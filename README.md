@@ -5,7 +5,7 @@
 LamCode is an interactive programming learning platform designed to make learning Data Structures and Algorithms (DSA) easier through a combination of structured lessons, visual animations, hands-on coding exercises, and assessments.
 Instead of relying solely on traditional text-based tutorials, LamCode introduces an engaging, game-inspired learning experience that helps learners understand programming concepts step by step.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |---|---|
